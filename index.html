@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-label="2048 game">
+      <header class="game-header">
+        <div>
+          <h1>2048</h1>
+          <p class="subtitle">Join the tiles, reach 2048.</p>
+        </div>
+
+        <section class="score-panel" aria-label="Score">
+          <div class="score-box">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <button id="new-game-button" class="button" type="button">New Game</button>
+        </section>
+      </header>
+
+      <section class="board-wrap">
+        <div id="board" class="board" aria-label="2048 board" tabindex="0">
+          <div class="grid-cells" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div id="tile-layer" class="tile-layer" aria-hidden="true"></div>
+
+          <div id="message" class="message hidden" role="status" aria-live="polite">
+            <div class="message-card">
+              <h2 id="message-title">Game Over</h2>
+              <p id="message-text">No more moves are available.</p>
+              <div class="message-actions">
+                <button id="continue-button" class="button secondary" type="button">
+                  Continue
+                </button>
+                <button id="restart-button" class="button" type="button">Restart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
